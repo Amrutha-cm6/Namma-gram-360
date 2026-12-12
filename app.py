@@ -7,8 +7,8 @@ from google import genai
 from google.genai import types
 
 # 1. Setup Gemini Client (Replace with your actual API key)
-k1 = "AQ.Ab8RN6KqKb7VteVcIPq1C819"
-k2 = "LJPi2KRRZvnKfjjkcJ1MqOWsEA"
+k1 = "AQ.Ab8RN6KZQ0T7I0i7D6Mp6S7I"
+k2 = "bmffduWHtHsjNRiwNmDAszVO7A"
 client = genai.Client(api_key=k1 + k2)
 # 2. Initialize SQLite Database
 conn = sqlite3.connect("nammagram.db", check_same_thread=False)
